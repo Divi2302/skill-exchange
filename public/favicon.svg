@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Background circle -->
+  <circle cx="24" cy="24" r="24" fill="#14b8a6"/>
+  <!-- Letter H -->
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle"
+    font-family="Arial, sans-serif" font-weight="900" font-size="26"
+    fill="white" letter-spacing="-1">H</text>
+  <!-- Small sparkle dot top-right -->
+  <circle cx="36" cy="12" r="3" fill="#fbbf24"/>
+</svg>

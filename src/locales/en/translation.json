@@ -1,0 +1,79 @@
+{
+  "common": {
+    "explore": "Explore",
+    "create": "Create",
+    "profile": "Profile",
+    "hub": "Community",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "filter": "Filter",
+    "search": "Search classes, teachers...",
+    "all": "All",
+    "free": "Free",
+    "coins": "Coins",
+    "paid": "Paid",
+    "online": "Online",
+    "offline": "Offline",
+    "follow": "Follow",
+    "following": "Following",
+    "online_mode": "Online — Click to simulate offline",
+    "offline_mode": "Offline — Click to go online",
+    "syncing": "Sync pending actions"
+  },
+  "credit": {
+    "balance_display": "{{balance}} Coins"
+  },
+  "currency": {
+    "credits": "coins"
+  },
+  "profile": {
+    "name": "Full Name",
+    "bio": "About You",
+    "location": "Your City / District",
+    "vpa": "UPI Payment Address",
+    "skills_teach": "Skills I Can Teach",
+    "skills_learn": "Skills I Want to Learn"
+  },
+  "session": {
+    "title": "Class Title",
+    "desc": "Description",
+    "category": "Category",
+    "date": "Date",
+    "time": "Time",
+    "mode": "Delivery Mode",
+    "cost_type": "Session Cost",
+    "create_title": "Host a New Class",
+    "host_by": "by {{name}}",
+    "booked": "✓ Enrolled",
+    "book_now": "Join Class",
+    "details": "Session Details",
+    "about_host": "About the Teacher",
+    "booking_confirm": "Confirm Enrollment",
+    "booking_confirm_text": "You are enrolling in \"{{title}}\" for {{price}}. Proceed?"
+  },
+  "upi": {
+    "title": "Pay via UPI",
+    "scan_instruction": "Scan this QR with Google Pay, PhonePe, BHIM, or any UPI-enabled app to complete payment.",
+    "vpa_label": "Payee UPI Address",
+    "amount_label": "Amount",
+    "confirm_btn": "I've Paid — Confirm Booking"
+  },
+  "feed": {
+    "trending": "Browse by Skill",
+    "recommended": "Recommended for You",
+    "no_results": "No classes found matching your filters. Try adjusting your search."
+  },
+  "hero": {
+    "title": "Unlock and Exchange Skills in Your Community",
+    "subtitle": "A localized, offline-first platform empowering individuals to trade knowledge directly using secure coins or UPI."
+  },
+  "about": {
+    "title": "Our Story",
+    "description": "Hunar Exchange is a peer-to-peer skill-sharing platform built to empower local communities across India. We believe that everyone possesses valuable skills—whether it is cooking traditional meals, hand-stitching clothing, or coding mobile applications.",
+    "founder_title": "Meet Our Founder",
+    "founder_name": "Divya Babbar",
+    "founder_bio": "Divya envisioned Hunar Exchange as a digital space to bridge the knowledge gap, promoting financial inclusion and collaborative learning for low-bandwidth and offline-first environments."
+  }
+}
